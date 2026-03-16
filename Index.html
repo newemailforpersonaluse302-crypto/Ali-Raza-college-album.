@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>College Albums</title>
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color:white;
+  position:relative;
+  min-height:100vh;
+  overflow-x:hidden;
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.3);
+  z-index:-1;
+}
+
+header{
+  background: linear-gradient(to right, #ff512f, #dd2476);
+  color:white;
+  text-align:center;
+  padding:25px;
+  font-size:30px;
+  border-radius:0 0 20px 20px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.3);
+  text-shadow:1px 1px 4px rgba(0,0,0,0.6);
+}
+
+.albums{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+  padding:40px;
+}
+
+.album{
+  background: rgba(255,255,255,0.1);
+  border-radius:15px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.5);
+  overflow:hidden;
+  text-align:center;
+  backdrop-filter:blur(7px);
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.album:hover{
+  border:2px solid #ffdd00;
+  transform: scale(1.05);
+  box-shadow:0 12px 30px rgba(0,0,0,0.7);
+}
+
+.album img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  transition: transform 0.3s ease;
+}
+
+.album img:hover{
+  transform: scale(1.1);
+}
+
+.album h3{
+  padding:10px 0 5px 0;
+  font-size:20px;
+  color:#fff;
+  text-shadow:1px 1px 3px rgba(0,0,0,0.6);
+}
+
+.album p{
+  padding:0 10px 15px 10px;
+  font-size:15px;
+  line-height:1.5;
+  color:#f0f0f0;
+  text-shadow:1px 1px 2px rgba(0,0,0,0.5);
+}
+
+footer{
+  background: linear-gradient(to right, #ff512f, #dd2476);
+  color:white;
+  text-align:center;
+  padding:20px;
+  border-radius:20px 20px 0 0;
+  margin-top:30px;
+  box-shadow:0 -5px 15px rgba(0,0,0,0.3);
+}
+
+/* AUDIO PLAYER STYLING */
+audio{
+  display:block;
+  margin:20px auto;
+  outline:none;
+}
+</style>
+</head>
+<body>
+
+<header>My College Photo Albums</header>
+
+<!-- Background Song -->
+<audio autoplay loop controls>
+  <source src="song.mp3" type="audio/mp3">
+  Your browser does not support the audio element.
+</audio>
+
+<div class="albums">
+
+<!-- Albums 1-20 -->
+<div class="album"><img src="1.jpg"><h3>College Life</h3><p>Memorable moments during college life with friends and events.</p></div>
+<div class="album"><img src="2.jpg"><h3>Friends Moments</h3><p>Fun times and bonding with classmates during breaks and outings.</p></div>
+<div class="album"><img src="3.jpg"><h3>Sports Day</h3><p>Action-packed sports day with teams competing and enjoying.</p></div>
+<div class="album"><img src="4.jpg"><h3>College Event</h3><p>Annual college events, competitions, and celebrations.</p></div>
+<div class="album"><img src="5.jpg"><h3>Cultural Fest</h3><p>Participating in cultural programs and stage performances.</p></div>
+<div class="album"><img src="6.jpg"><h3>Lab Work</h3><p>Practical sessions and lab activities during college courses.</p></div>
+<div class="album"><img src="7.jpg"><h3>Study Groups</h3><p>Group study and project collaborations with friends.</p></div>
+<div class="album"><img src="8.jpg"><h3>Field Trip</h3><p>Exciting educational field trips and excursions.</p></div>
+<div class="album"><img src="9.jpg"><h3>Seminars</h3><p>Knowledge sharing through seminars and workshops.</p></div>
+<div class="album"><img src="10.jpg"><h3>Graduation</h3><p>Memorable graduation day and celebrations.</p></div>
+<div class="album"><img src="11.jpg"><h3>Lab Experiments</h3><p>Hands-on experiments and technical learning moments.</p></div>
+<div class="album"><img src="12.jpg"><h3>College Trips</h3><p>Educational trips and exploration with classmates.</p></div>
+<div class="album"><img src="13.jpg"><h3>Events Preparation</h3><p>Preparing for college festivals and competitions.</p></div>
+<div class="album"><img src="14.jpg"><h3>Annual Day</h3><p>Annual day celebration with performances and awards.</p></div>
+<div class="album"><img src="15.jpg"><h3>Workshops</h3><p>Participating in skill-based workshops organized by college.</p></div>
+<div class="album"><img src="16.jpg"><h3>Sports Practice</h3><p>Regular practice sessions preparing for inter-college competitions.</p></div>
+<div class="album"><img src="17.jpg"><h3>Clubs & Societies</h3><p>Participation in clubs like drama, music, and debate.</p></div>
+<div class="album"><img src="18.jpg"><h3>Farewell</h3><p>Farewell party and emotional goodbyes with friends.</p></div>
+<div class="album"><img src="19.jpg"><h3>Competitions</h3><p>Various inter-college competitions and achievements.</p></div>
+<div class="album"><img src="20.jpg"><h3>Extra Curricular</h3><p>Participation in extra-curricular activities and fun events.</p></div>
+
+</div>
+
+<footer>© Love for my friends</footer>
+
+</body>
+</html>
